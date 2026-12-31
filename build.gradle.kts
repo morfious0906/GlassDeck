@@ -34,3 +34,9 @@ tasks.register("clean", Delete::class) {
 tasks.register("clean", Delete::class) {
     delete(rootProject.layout.buildDirectory)
 }
+ plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+    id("org.jetbrains.kotlin.plugin.compose")
+ }
+ 
